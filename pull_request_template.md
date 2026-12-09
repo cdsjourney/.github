@@ -1,63 +1,49 @@
 
 # Pull Request
 
-## 1. Summary
-<!-- Describe what this PR does and why. -->
+## Summary
+<!-- Explain WHAT changed and WHY. Keep it to 2–4 sentences. -->
 
-## 2. Related Issue
+## Changes
+<!-- List the important changes. Mention affected modules or components. -->
+-
+-
+-
+
+## Related Issue
+<!-- Link the related issue or task. Use "Closes #123" to automatically close an issue when this PR is merged. -->
 Closes #
 
-## 3. Type of Change
+## Type of Change
+<!-- Select all applicable options by changing [ ] to [x]. -->
 - [ ] Feature
-- [ ] Bug fix
+- [ ] Bug Fix
 - [ ] Refactoring
-- [ ] UI/UX improvement
-- [ ] Performance improvement
-- [ ] Security improvement
+- [ ] UI/UX
+- [ ] Performance
+- [ ] Security
 - [ ] Documentation
-- [ ] Breaking change
+- [ ] Breaking Change
 
-## 4. Changes Made
--
--
--
-
-## 5. Technical Details
-- Frontend:
-- Backend:
-- API changes:
-- Database changes:
-- Dependencies:
-
-## 6. Testing
-- [ ] Unit tests added/updated
-- [ ] Existing tests passing
-- [ ] Integration tests passing
+## Testing
+<!-- Mention how the changes were verified. Include relevant test scenarios or commands. -->
+- [ ] Unit tests passed
+- [ ] Integration tests passed
 - [ ] Manual testing completed
-- [ ] Edge cases verified
+- [ ] Not applicable (explain below)
 
-## 7. Screenshots / Demo
-<!-- Required for UI changes. -->
+**Testing details:**
+<!-- Mention important scenarios tested, or explain why testing was not applicable. -->
 
-## 8. Security & Performance
-- [ ] No secrets or credentials committed
-- [ ] Input validation implemented
-- [ ] Error handling implemented
-- [ ] No unnecessary performance regressions
-- [ ] Authorization and permissions verified
+## Screenshots / Demo
+<!-- Required for UI changes. Add before/after screenshots or a demo link. Write "Not applicable" for non-UI changes. -->
 
-## 9. Deployment & Configuration
-- [ ] No deployment changes required
-- [ ] Environment variables documented
-- [ ] Database migrations included (if applicable)
-- [ ] Deployment steps documented (if applicable)
+## Impact & Deployment
+<!-- Mention only if applicable. Otherwise write "None". -->
+- **Affected areas:**
+- **API / Database changes:**
+- **Configuration / Migration:**
+- **Deployment considerations:**
 
-## 10. Reviewer Checklist
-- [ ] Code follows project architecture
-- [ ] No unnecessary code or console logs
-- [ ] No duplicate or unused code
-- [ ] Documentation updated
-- [ ] Backward compatibility considered
-
-## 11. Additional Notes
-<!-- Mention risks, limitations, dependencies, or reviewer instructions. -->
+## Reviewer Notes
+<!-- Highlight anything reviewers should pay special attention to, such as complex logic, risks or important decisions. Write "None" if not applicable. -->
